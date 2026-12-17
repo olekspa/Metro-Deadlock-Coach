@@ -45,9 +45,9 @@ Check each exit code. Expect portrait checks for 88 files, Base and Tiny Whisper
 
 Use setup_devices.py to inventory displays and Windows defaults. Respect the user's preferred monitor. Normalization uses the actual game window, with 3840x2160 as the reference. Prefer native 1920x1080, 2560x1440 or 3840x2160 at 16:9 with standard HUD. On ultrawide or letterboxed setups suggest a supported 16:9 game window on that monitor. Do not change desktop resolution, scaling or audio defaults without permission. For missing audio, review Windows microphone privacy and default devices with the user. Never infer a working microphone from enumeration.
 
-## 4. Separate private practice acceptance
+## 4. Launch and verify live coaching
 
-Only when expressly requested for a confirmed private practice session, read docs/coach-instructions.md, explain the data flow and run the following in a retained PowerShell session after the player opens the game.
+An explicit request to start live coaching is sufficient for normal matchmaking or private practice. Do not ask the player to confirm a private lobby. Read docs/coach-instructions.md, explain the data flow and run the following in a retained PowerShell session after the player opens the game.
 
 ```powershell
 'M' | & '.\Start CoachMetro.cmd'
@@ -55,7 +55,7 @@ Only when expressly requested for a confirmed private practice session, read doc
 
 Use S only for a requested mic-off session. Use Start CoachMetro Text Only.cmd for captions without speech. Do not enable remote SSH or legacy Pocket routes. In another terminal check `.\Coach.cmd state` twice. Require live=true, the same session, an increasing sample, and a readable clock. Check the launcher for automatic readiness and MIC LIVE True with the correct device. Verify a real question, a relevant reply and actual audio with the player. A separate integrated coach field can be idle. If built-in speech fails, inspect captions and report it. If the HUD stays unreadable, check the window and standard HUD before retrying. Do not open a second observer.
 
-Stop with `.\Coach.cmd stop`, then verify `.\Coach.cmd state` and process exit. Never leave capture running outside private practice.
+Stop with `.\Coach.cmd stop`, then verify `.\Coach.cmd state` and process exit. Stop capture when the player ends the coaching session or leaves the match.
 
 ## 5. Handoff and removal
 

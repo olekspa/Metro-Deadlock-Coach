@@ -35,7 +35,7 @@ Review [the setup script](SetupLocal.ps1) and [data handling](SECURITY.md). Doub
 2. Run **Start CoachMetro.cmd**. Press **M** or Enter for the default mic, **S** for no microphone, or **Q** to cancel. Nearby speech may be transcribed. Game images and question text go to Codex under your plan.
 3. Wait for the HUD and automatic coaching readiness. With the mic enabled, look for `MIC LIVE True` and the right headset. Ask “Who am I playing?” Check the reply against your highlighted portrait.
 4. For captions without speech, run **Start CoachMetro Text Only.cmd** instead. Captions appear in the terminal and the latest line is written to `private/fast/live-coach.txt`. This launcher still offers a mic choice.
-5. Stop with `.\Coach.cmd stop` from a second PowerShell window in the project. Confirm `.\Coach.cmd state` reports inactive before leaving practice. Sessions are limited to 30 minutes.
+5. Stop with `.\Coach.cmd stop` from a second PowerShell window in the project. Confirm `.\Coach.cmd state` reports inactive before leaving the match. Sessions are limited to 30 minutes.
 
 Check the rules for your match before using live coaching. Recognition is experimental. Obscured icons, layout changes, simultaneous speech and network delays can cause incorrect or late advice. Optional hand-cropped HUD and kill/assist badge templates from private recordings are omitted. Recognition can differ from the developer build.
 
