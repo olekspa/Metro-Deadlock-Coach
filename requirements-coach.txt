@@ -1,0 +1,7 @@
+numpy==2.5.3
+opencv-python==5.1.0.95
+windows-capture==2.0.1
+httpx==0.29.0
+aiortc==1.17.2
+av==19.1.0
+sounddevice==0.5.6

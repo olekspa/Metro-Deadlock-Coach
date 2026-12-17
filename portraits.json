@@ -1,0 +1,310 @@
+[
+  {
+    "name": "Infernus",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_sm.png",
+    "url_sha256": "8789e8c80f48d7f9ab663bc286bb7fcb4d4c6d6719e3602f0fcc53bc15480033",
+    "small_sha256": "c0785bf8b9d996ef90603ee3a57bccb7ec5f51ff679d586262a8aaa9f040dd0b"
+  },
+  {
+    "name": "Seven",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_sm.png",
+    "url_sha256": "40b19a279d877ba5661e265c4e730786d0c0fa3f34dd72647f42503dcc355ddd",
+    "small_sha256": "f3142489e46585893fbb5c606a37c617fcd22e6a1c315de1f5b481d7d40883b5"
+  },
+  {
+    "name": "Vindicta",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_sm.png",
+    "url_sha256": "81c82adfceba8b94ca9a59240c83944be44b210b44e0b9f5c90d176f10ef4c2a",
+    "small_sha256": "68bb1c76971e985b626ebbcea44c2350ad365e8c2b765490555cf6ed627ca362"
+  },
+  {
+    "name": "Lady Geist",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_sm.png",
+    "url_sha256": "88132e89bb6874601d1f0d5d52c07687e822f74c0c7425f4665a04c6b6745aae",
+    "small_sha256": "acafc348cacef0fcf86dd3a9fb9c860c0b2594c3c315faf1f929daf6335c15cd"
+  },
+  {
+    "name": "Abrams",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_sm.png",
+    "url_sha256": "1db648c1d3539c0b930b70b8593fbe84dc7f6c161d152621259c241bf1e5cade",
+    "small_sha256": "b467240903f5ae6ef639125737cd3f8c80236a0a614540800892a3d05e344f65"
+  },
+  {
+    "name": "Wraith",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_sm.png",
+    "url_sha256": "9308e326e1a06016b5dc80e48a227c41935f3cbb9e5d7af8da1b4559e978ebee",
+    "small_sha256": "03983eebb700738d5dcbe415b2534ea3790a3c46aee2dc744c3f1030ef44ecfb"
+  },
+  {
+    "name": "McGinnis",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_sm.png",
+    "url_sha256": "3f5389dcdba1e41d0466dd46110791a7d69e4bf1a4135060f5351973fb5bee4b",
+    "small_sha256": "ba2d9ece333f66937df23d9cfe85cfa262e217f24aec7d68bbcb475f0b28fc45"
+  },
+  {
+    "name": "Paradox",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_sm.png",
+    "url_sha256": "18b173604bd9c6e79cabad8939fae2268bf2665bd72baed3543500bc9a01b12b",
+    "small_sha256": "aa5761cd37ef41349090469f7fd7a7c9a86b6f8dd8f2fb6ba166abcb4c457856"
+  },
+  {
+    "name": "Dynamo",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_sm.png",
+    "url_sha256": "43be8545d9eeb49f8a566ee0663e09de4a2b6a139ac322475a214e5d64624938",
+    "small_sha256": "06ffd10a04cda5aebc5b560b8ab99cee2cc64e4e78b073880390a20f325d10dc"
+  },
+  {
+    "name": "Kelvin",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_sm.png",
+    "url_sha256": "95b062ae67d3a9854211db150c2dfb29beff336d74ff4b99697f32d4cbbc6602",
+    "small_sha256": "3854668926f8f110190f6e01cdb2dd64642a958eeb28872a997a7e71bdf58520"
+  },
+  {
+    "name": "Haze",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_sm.png",
+    "url_sha256": "46f877a593e53a25c5155d96d0284a11be0a29ab54ee0c7bf60fb8132208a459",
+    "small_sha256": "1fbddd7da7979da8c513f3ec742fc01746ff5b493dd996aa6a6d2e5fc6e51cd4"
+  },
+  {
+    "name": "Holliday",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_sm.png",
+    "url_sha256": "ba42c3125006375a2370f4bb0620356bd5f0e55c87416db8325b9c9698b1ed26",
+    "small_sha256": "225b5038075b9179af58c0454e5231cc8a9a17a6c56405d28f942dc1b6727524"
+  },
+  {
+    "name": "Bebop",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_sm.png",
+    "url_sha256": "22aa09884854dd92d570a47f60cc437883c3821cb17bed9b481c8a9c99ed57b8",
+    "small_sha256": "ba3acabcf209bdc6466c7b2057ee5ff4719a28e2110dec7989cb00dad1e42f2a"
+  },
+  {
+    "name": "Calico",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_sm.png",
+    "url_sha256": "494e57918787d6c7764f7254fad675482fc5ae3e8eab7a89849f6398163e00ba",
+    "small_sha256": "f9d10d64c79e633090759fa1864b84f76ffa504c430c136fd231701fc930c105"
+  },
+  {
+    "name": "Grey Talon",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_sm.png",
+    "url_sha256": "8dacc9623dce24dc5edaeb186f20320d4ed00c0a02be5d12b06bbc23314b86d4",
+    "small_sha256": "12a077bbb45a3f66b3229e053236f1050ce00308b36e7e64b9770569275e31b0"
+  },
+  {
+    "name": "Mo & Krill",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_sm.png",
+    "url_sha256": "e28e9a0afcfcfa9d25093aa73af730034d16610e52be92fdbccdec7fc616ba55",
+    "small_sha256": "a125c0cb9ee0e4a394a934aa579bb1a6c5890c271381813341ece00de3af8d30"
+  },
+  {
+    "name": "Shiv",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_sm.png",
+    "url_sha256": "e3d42d89d740790dd45dfb6b453300a698ac56f7827caf57ded9454b70fab4e4",
+    "small_sha256": "70540bf67be20750080dfaeb92cd5e2d908d31f9e3229ee526766359938eb03c"
+  },
+  {
+    "name": "Ivy",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_sm.png",
+    "url_sha256": "57686a913beb60ce32ae78bbdc843b4a41f7e14e71c62481d304430b3520101e",
+    "small_sha256": "f70d24e485469f279af54d8596167e15f8cb46ec2d52603853efe7280c03dd9a"
+  },
+  {
+    "name": "Warden",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_sm.png",
+    "url_sha256": "716306bfddee51e24e18648194260906c7feb1f62a7f38b116de896ace208b2a",
+    "small_sha256": "601a750fd0e412f3c050eb810c1400c868fc6e13d001a7366888cb9c4d9d6406"
+  },
+  {
+    "name": "Yamato",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_sm.png",
+    "url_sha256": "04771a0845eee1f1995ee71358bb37b0567b30fb0f9a31009a72615fb7f7cdb2",
+    "small_sha256": "61af1d624badb682bb785648b459204ae0d125e226b7e76e3396466ecbe3b548"
+  },
+  {
+    "name": "Lash",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_sm.png",
+    "url_sha256": "1d230357160a29e008799642b40ad151684e0e391d872227d9462368ce9aed20",
+    "small_sha256": "780c99b0def5efd75cf5b9e1980137880f3fc6070c8ed2de09d2d5841da22226"
+  },
+  {
+    "name": "Viscous",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_sm.png",
+    "url_sha256": "d7ea2aa04995a03a1579dec99c5fa9f4ba0f4c8b4b68b3910b95069c27738499",
+    "small_sha256": "fc238604a0c535debebde84cb8e22d21be9a67fd3b4818c745f73db0b322987c"
+  },
+  {
+    "name": "Pocket",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_sm.png",
+    "url_sha256": "ff6d5c1c1e68694a462e658148a4c55f5f360f2786194cef16f7e5f1576aa69b",
+    "small_sha256": "69de5b1e018e7d6081938147e3937b8689a2dc9468b91793daaad2287013126b"
+  },
+  {
+    "name": "Mirage",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_sm.png",
+    "url_sha256": "ed12bae1c14abc89bee08de730a70a57a78338f42f446e02e92c4e28d49ce301",
+    "small_sha256": "8d7e7ad4274e7758b40fe4c9da24efe29ef36b811a7ce040424882e5544a38ff"
+  },
+  {
+    "name": "Vyper",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_sm.png",
+    "url_sha256": "3d09c6b152c754445e1fcad7ee1bbd36442c1fa252ad3d34ecc9fa4facdf848a",
+    "small_sha256": "930fdb00be02ea39221e59c117b7cd127d960a90c3ca8fcd8ae3755630c386e2"
+  },
+  {
+    "name": "Sinclair",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_sm.png",
+    "url_sha256": "dd370ad60e06d11a66c34ed56d3a04f3dfab6c35665478820d502f609210b033",
+    "small_sha256": "f062306b5a73c194acd3ed2b265104b2b63f5662f9a5e910177e7c35ca58fa0e"
+  },
+  {
+    "name": "Mina",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_sm.png",
+    "url_sha256": "653ef5001fc8cb5dd7c3154bb3dca4b7edd119681932bc348e01fd5760b09081",
+    "small_sha256": "e51b2f90c8a7970628bd0168925c816662debd73059af21dcb46c0ebe0ae1fa4"
+  },
+  {
+    "name": "Drifter",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_sm.png",
+    "url_sha256": "d889ec4082c35bf839ed7c2bd2402b713ad781b4850be61bb127cd8e66602fb7",
+    "small_sha256": "b18102f69ed14af77a2ad5e137092caf83fe457ddb2cba5937d424e99f6f0f4e"
+  },
+  {
+    "name": "Venator",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_sm.png",
+    "url_sha256": "3b6be73a3ab110ccbffd83a964b8f7fa828e4a9c84c7fcf38cb1bdf483bd803a",
+    "small_sha256": "b7f32ad4d3d5d75877ea09fefc619d6a665e2f7ef93fc94d8a828d6a4717d879"
+  },
+  {
+    "name": "Victor",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_sm.png",
+    "url_sha256": "521457a6886cae80b2289feb92b53a1e2e0c177312962f905e28e3b107ab2a11",
+    "small_sha256": "1ba1f8c97a72f0bea5f5e14e222b10056097f006977732a0b24dbbd5e8448ca1"
+  },
+  {
+    "name": "Paige",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_sm.png",
+    "url_sha256": "2c4e3e698ba5a057b0d83a03ebc6c50a868b4ecfdeea7d37a2aa5aa2dca6d30b",
+    "small_sha256": "250f7925e115e79ccad219cf4f682082ea4c56b5df78c6e8413c60857ea995dc"
+  },
+  {
+    "name": "The Doorman",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_sm.png",
+    "url_sha256": "ddd208b4686293389c7e0a9a00e4417fd3bc45e46fa82253d55eb8814713397a",
+    "small_sha256": "22f692909886c56c2d330588589398091eb62336f319f24934f0d8a69d4471d8"
+  },
+  {
+    "name": "Billy",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_sm.png",
+    "url_sha256": "3a0852e47e25ce19a295ed7c3a6eabdcab79f3246a33e936dae7fa04e62145de",
+    "small_sha256": "9f27f41517002570d9b0acbd8edb8111deb861e4f7e8a0a557d37b0dcf5f7897"
+  },
+  {
+    "name": "Graves",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_sm.png",
+    "url_sha256": "4ad6fd3c2a3d5b0b7d15d9b38f5c63f1de1a3ad23c2d8fd1345a8dc5dc082477",
+    "small_sha256": "4bfab155b72d9b22bd7401890618478adb5d181ec68c17ef04797854ee8e19e0"
+  },
+  {
+    "name": "Apollo",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_sm.png",
+    "url_sha256": "193844c0f4fe9a0c49f8a9bc06c2b4f2f3d7c41b13600edf546bac566875c03f",
+    "small_sha256": "163f48e5bce8773bdcb217355d1335ff9b2a2792be67420bf0f961e3e6f0512c"
+  },
+  {
+    "name": "Deadman Danny",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_sm.png",
+    "url_sha256": "642479f50cb560a3e6fecb96a0e6e8e411c50969634464a7808c865b65d9a329",
+    "small_sha256": "f75dcd51649b797f220510fb67062c987e8ca44a7a6c3e9ffcf918f90721a03c"
+  },
+  {
+    "name": "Rem",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_sm.png",
+    "url_sha256": "40f35a6b28f434e65cb240310ccdc3d39c47053ec2a18367a029a4eba3a429d7",
+    "small_sha256": "581011fb12b323aa9e45b8f755318c4322213ead4a77c16434ce34e90cc679ad"
+  },
+  {
+    "name": "Silver",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_sm.png",
+    "url_sha256": "2008f47612babd7719e8279eeb2ec6dab271f0477ca9e71defbc30648dc31123",
+    "small_sha256": "7364aaa1196cb819d0770a684256a4f3e0038311a1888214d4c60f53d29cae06"
+  },
+  {
+    "name": "Celeste",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_sm.png",
+    "url_sha256": "a86af7b5fa8bdafde295579764eb441cb4de3c8c48ed3f218248166706ee7b75",
+    "small_sha256": "416e9d2d827966503a577f5cf686589586f400dd3655fbf09e2f4502cc3d29fd"
+  },
+  {
+    "name": "Rat King",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_sm.png",
+    "url_sha256": "425efd2232f1359e2eeaa50be1041d405179ba3f5ee6c9b73772052f22fc2c42",
+    "small_sha256": "1b937a87597ef10b5a03fb5ef7b649887fbbabbf4cdc361e4fa3511a0547a799"
+  },
+  {
+    "name": "Solomon",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_sm.png",
+    "url_sha256": "bc513ba5cd1623c382869224afa4442ee688dc0a33987fea38ae25a1dab069af",
+    "small_sha256": "931ee6dc10e6d582461bf6c353e29cc9dce0b4518fc74f1bc8152a8fed386d73"
+  },
+  {
+    "name": "Violet",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_sm.png",
+    "url_sha256": "48eef8041a693a3af416d9516145dec7584e0f8765ad141347e7a200f2a90f4e",
+    "small_sha256": "5ea352d8a7a13486e8ba9ed8663434f30813c69986c9b9d841456711576ecb0c"
+  },
+  {
+    "name": "Nurse Harrow",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_sm.png",
+    "url_sha256": "9734cff716a67eea056b2eb87b4191091ca78468a0243870be0b36c6d5a580e3",
+    "small_sha256": "52e6f43e0180861b48b35cdf7b28f3f561dbe98fa8ded2577dd6aaa1e73186ad"
+  },
+  {
+    "name": "Baba",
+    "url": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_vertical.png",
+    "small": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_sm.png",
+    "url_sha256": "514bb3d4120ac59ed9ba4bd1d8ea6530d6f5b3d01597467beab7183d39d833d3",
+    "small_sha256": "fca50f5d485ac1fc8b10e0474e27c3ebe005894eedc5988b643dc302c2648441"
+  }
+]
