@@ -1,4 +1,4 @@
-"""Private bot feed. Never provide the expected tag to the visual reader."""
+"""Deadlock kill feed. Never provide the expected tag to the visual reader."""
 
 FIELDS = {
     "hero_kill": {"type": "boolean"},

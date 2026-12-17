@@ -723,7 +723,7 @@ if __name__ == "__main__":
     p.add_argument(
         "--talk",
         action="store_true",
-        help="Opt in to hands-free microphone audio sent to Codex during this private match",
+        help="Opt in to hands-free microphone audio sent to Codex during this match",
     )
     p.add_argument(
         "--borderless",

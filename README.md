@@ -1,6 +1,6 @@
 # Metro Deadlock Coach
 
-A Windows companion for **private Deadlock bot practice**. Ask questions through your headset while the coach watches the game window. It tracks hero identity, lane opponents, map pressure and recent mistakes, then offers short tactical calls. The default style includes profanity and sarcastic roasts.
+A Windows companion for **Deadlock matches**. Ask questions through your headset while the coach watches the game window. It tracks hero identity, lane opponents, map pressure and recent mistakes, then offers short tactical calls. The default style includes profanity and sarcastic roasts.
 
 **Public edition** · Local Whisper transcription · Codex gameplay analysis · Qwen3-TTS 0.6B CUDA · 1,748 cached Metro reactions
 
@@ -29,14 +29,14 @@ Set-Location Metro-Deadlock-Coach
 
 Review [the setup script](SetupLocal.ps1) and [data handling](SECURITY.md). Double-click **Setup CoachMetro.cmd**. Follow the official Codex sign-in flow if prompted. Setup downloads tools, Python packages, speech recognition weights, hero templates and Qwen assets. No administrator privileges should be needed.
 
-## First private match
+## First match
 
-1. Start Deadlock yourself. Use a private bot match and the standard 16:9 HUD in borderless mode.
+1. Start Deadlock yourself. Use the standard 16:9 HUD in borderless mode.
 2. Run **Start CoachMetro.cmd**. Press **M** or Enter for the default mic, **S** for no microphone, or **Q** to cancel. Nearby speech may be transcribed. Game images and question text go to Codex under your plan.
 3. Wait for the HUD and automatic coaching readiness. With the mic enabled, look for `MIC LIVE True` and the right headset. Ask “Who am I playing?” Check the reply against your highlighted portrait.
 4. For captions without speech, run **Start CoachMetro Text Only.cmd** instead. Captions appear in the terminal and the latest line is written to `private/fast/live-coach.txt`. This launcher still offers a mic choice.
 5. Stop with `.\Coach.cmd stop` from a second PowerShell window in the project. Confirm `.\Coach.cmd state` reports inactive before leaving practice. Sessions are limited to 30 minutes.
 
-Use only in private practice. Recognition is experimental. Obscured icons, layout changes, simultaneous speech and network delays can cause incorrect or late advice. Optional hand-cropped HUD and kill/assist badge templates from private recordings are omitted. Recognition can differ from the developer build.
+Check the rules for your match before using live coaching. Recognition is experimental. Obscured icons, layout changes, simultaneous speech and network delays can cause incorrect or late advice. Optional hand-cropped HUD and kill/assist badge templates from private recordings are omitted. Recognition can differ from the developer build.
 
 [Agent runbook and troubleshooting](docs/AGENT-SETUP.md) · [Privacy, downloads and review checklist](SECURITY.md) · [Agent instructions](AGENTS.md)

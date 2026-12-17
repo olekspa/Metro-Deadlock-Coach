@@ -543,7 +543,7 @@ def run(args, stack):
 
         state = read_state()
         if not state.get("live") or state.get("coach", {}).get("connected"):
-            raise SystemExit("Start a plain private practice observer first.")
+            raise SystemExit("Start a plain game window observer first.")
         session = state["session"]
     if args.vision and not args.auto:
         from codex_coach import PRIVATE, atomic_text
@@ -552,7 +552,7 @@ def run(args, stack):
 
         pool = stack.enter_context(ThreadPoolExecutor(max_workers=1))
         print(
-            "Private practice: one current game image per question goes to Codex with your transcript. Uses plan allowance."
+            "Live coaching: one current game image per question goes to Codex with your transcript. Uses plan allowance."
         )
     demo = args.mode == "bench"
     with subprocess.Popen(
@@ -1467,26 +1467,26 @@ def arguments(argv=None):
     parser.add_argument(
         "--vision",
         action="store_true",
-        help="Send one current game window per private practice question",
+        help="Send one current game window per gameplay question",
     )
     mic_mode = parser.add_mutually_exclusive_group()
     mic_mode.add_argument(
         "--hands-free",
         action="store_true", default=None,
-        help="Enable automatic microphone turns during private practice",
+        help="Enable automatic microphone turns during a match",
     )
-    mic_mode.add_argument("--no-mic", action="store_true", help="Disable microphone for automatic private practice")
+    mic_mode.add_argument("--no-mic", action="store_true", help="Disable microphone for automatic match coaching")
     parser.add_argument(
-        "--player", help="Exact private bot player tag for kill and assist checks"
+        "--player", help="Exact player tag for kill and assist checks"
     )
     parser.add_argument(
         "--auto",
         action="store_true",
-        help="Private practice coaching with microphone enabled by default. Use --no-mic to opt out.",
+        help="Match coaching with microphone enabled by default. Use --no-mic to opt out.",
     )
     args = parser.parse_args(argv)
     if args.no_mic and not args.auto:
-        parser.error("--no-mic requires automatic private practice")
+        parser.error("--no-mic requires automatic match coaching")
     if args.hands_free is None:
         args.hands_free = args.auto and not args.no_mic
     if args.light_output and (not args.auto or args.codex_speech or args.version_d
@@ -1505,7 +1505,7 @@ def arguments(argv=None):
         args.adaptive = not args.codex_speech
     if (args.vision or args.hands_free) and args.mode != "practice":
         parser.error(
-            "Vision and hands-free practice require a private practice observer."
+            "Vision and hands-free practice require a game window observer."
         )
     if args.version_d == "cpu":
         args.adaptive = True

@@ -137,7 +137,7 @@ def generate(model, data):
         if stats:
             task["historical PvP only, never quote numbers or predict a win"] = stats
     task["counterplay"] = {n: tips[n]["tip"] for n in targets}
-    instructions = """Write a fresh spoken Deadlock opening for a private practice match.
+    instructions = """Write a fresh spoken Deadlock opening for this match.
 Return only natural English dialogue, max 38 words. Aim for 18 if no enemies. You are a coach already speaking to the player.
 Never greet, introduce yourself or say your name. Use hero names or enemies. Never mention match type.
 Address the player by their exact hero if known. Say the exact lane color if known.

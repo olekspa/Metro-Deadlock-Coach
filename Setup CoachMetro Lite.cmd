@@ -7,5 +7,5 @@ if errorlevel 1 (
  pause
  exit /b 1
 )
-echo Lite setup complete. Use Start CoachMetro OpenAI.cmd or Start CoachMetro Text Only.cmd for a private bot match.
+echo Lite setup complete. Use Start CoachMetro OpenAI.cmd or Start CoachMetro Text Only.cmd for a Deadlock match.
 pause

@@ -940,7 +940,7 @@ async def _session(cli, demo, muted, extended, scenes, demo_tone, trace):
 
     initial = {} if demo else cli.read_state()
     if not demo and not initial.get("live"):
-        raise SystemExit("Start private practice and wait for a readable HUD first.")
+        raise SystemExit("Start the game observer and wait for a readable HUD first.")
     session = initial.get("session")
     pc = aiortc.RTCPeerConnection(aiortc.RTCConfiguration(iceServers=[]))
     analyst = MatchContext() if scenes else None
@@ -1186,7 +1186,7 @@ async def _session(cli, demo, muted, extended, scenes, demo_tone, trace):
             analyst.last_tone = tone
             analyst.was_live = True
             welcome = (
-                "Private match connected. Wait for the student or a verified play."
+                "Match connected. Wait for the student or a verified play."
             )
             bridge.mirror(welcome)
             latest = cli.read_state()

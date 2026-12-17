@@ -7,5 +7,5 @@ if errorlevel 1 (
  pause
  exit /b 1
 )
-echo Setup complete. Use Start CoachMetro.cmd for a private bot match.
+echo Setup complete. Use Start CoachMetro.cmd for a Deadlock match.
 pause

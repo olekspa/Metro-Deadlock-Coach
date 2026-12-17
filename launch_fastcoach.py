@@ -44,12 +44,12 @@ def main():
     if args.collect_maps:
         import os
         os.environ["COACHMETRO_COLLECT_MAPS"]="1"
-    print("Private Deadlock bot matches only. Open your game first.")
+    print("Open Deadlock before starting the coach.")
     print("Luna receives game-window frames and questions through your ChatGPT plan.")
     if output != "text":
         print("On low resources, built-in OpenAI voice may read coaching text using your plan. Text-only uses no speech.")
     print("Microphone ON by default. Nearby speech is transcribed locally.")
-    flags = microphone_flags(input("Private match: Enter/M = mic ON, S = mic OFF, Q = cancel: "))
+    flags = microphone_flags(input("Match: Enter/M = mic ON, S = mic OFF, Q = cancel: "))
     if flags is None:
         return
     old = read_state()

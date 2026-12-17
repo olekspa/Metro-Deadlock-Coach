@@ -37,7 +37,7 @@ def hud_answer(question, hud):
 
 def context(state):
     if not state.get("live") or state.get("mode") != "practice":
-        raise SystemExit("Start the private practice observer first.")
+        raise SystemExit("Start the game window observer first.")
     if state.get("coach", {}).get("connected"):
         raise RuntimeError("Realtime coach already active.")
     hud = {
@@ -219,7 +219,7 @@ class ReplySession:
                             capabilities={"experimentalApi": True})
             self.bridge.send("initialized", {}, True)
             rules = ("Standalone chat. No game or visual access." if self.mode == "talk"
-                     else "Private practice. Only the latest observation is current. " + RULES)
+                     else "Deadlock match. Only the latest observation is current. " + RULES)
             self.threads = MatchThread(self.bridge, self.model, COACH + rules + (STYLE if self.adaptive else ""))
         return self.threads
 

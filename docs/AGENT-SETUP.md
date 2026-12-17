@@ -47,7 +47,7 @@ Use setup_devices.py to inventory displays and Windows defaults. Respect the use
 
 ## 4. Separate private practice acceptance
 
-Only when expressly requested for a confirmed private bot match, read docs/coach-instructions.md, explain the data flow and run the following in a retained PowerShell session after the player opens the game.
+Only when expressly requested for a confirmed private practice session, read docs/coach-instructions.md, explain the data flow and run the following in a retained PowerShell session after the player opens the game.
 
 ```powershell
 'M' | & '.\Start CoachMetro.cmd'
