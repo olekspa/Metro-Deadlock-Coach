@@ -21,7 +21,13 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\SetupLocal.ps1 -NonInt
 if ($LASTEXITCODE -ne 0) { throw "Setup incomplete. Inspect the first error above." }
 ```
 
-This policy applies only to that process. Use no elevation. Setup provisions Python 3.12 with uv, .venv for observation and Codex communication, .venv-fast for speech recognition, and private/tools for local tools. It prefers existing codex.exe when available. Pass -PortableCodex to provision the pinned CLI locally if the installed CLI is incompatible. No CUDA runtime or local speech synthesis weights are needed.
+This policy applies only to that process. Use no elevation. Setup provisions Python 3.12 with uv, .venv for observation and Codex communication, .venv-fast for speech recognition, and private/tools for local tools. It prefers existing codex.exe when available. Pass -PortableCodex to provision the pinned CLI locally if the installed CLI is incompatible. The full installer uses setup_assets.py to fetch hash-pinned audio.cpp binaries, CUDA runtime libraries and Qwen3-TTS 0.6B GGUF weights. Do not install GPU drivers automatically. The reference and reaction WAVs are ordinary tracked files, even though their directories are ignored for untracked files. Do not delete them.
+
+### Verify the Metro voice
+
+Use the full install unless the user requests Lite. Check the console for 19 verified WAV references, two configuration files, 1,748 verified reactions and a Speech verified line naming the GPU and profile. A Qwen unavailable warning means only fallback output is available even if setup exits successfully. Confirm the actual output again during practice. For a silent retest run `.\.venv-fast\Scripts\python.exe setup_check.py` from the root. Never rebuild manifests to disguise an integrity failure. Inspect git status and restore only damaged files from a trusted revision, preserving user edits.
+
+Automatic selection uses free memory at launch. Below 3,072 MiB free VRAM, unknown GPU memory or below 4,096 MiB available system RAM, expect built-in speech or captions. Start CoachMetro Standard.cmd requests standard Qwen. Start CoachMetro OpenAI.cmd requests built-in voice. For an explicitly requested Lite install, add -Lite to SetupLocal.ps1 and --lite to setup_check.py. Lite skips local synthesis assets and validation.
 
 If sign-in is required, pause for the user. They should run `.\private\tools\codex.exe login` if that executable exists, otherwise `codex.exe login`, and sign in with ChatGPT. Never copy tokens, authentication files or a developer profile. Rerun setup after authentication. A failed model startup can mean their plan or CLI lacks the configured model. Report the failing check instead of substituting a billed API.
 
@@ -47,7 +53,7 @@ Only when expressly requested for a confirmed private bot match, read docs/coach
 'M' | & '.\Start CoachMetro.cmd'
 ```
 
-Use S only for a requested mic-off session. Use Start CoachMetro Text Only.cmd for captions without speech. Do not use legacy local voice flags. In another terminal check `.\Coach.cmd state` twice. Require live=true, the same session, an increasing sample, and a readable clock. Check the launcher for automatic readiness and MIC LIVE True with the correct device. Verify a real question, a relevant reply and actual audio with the player. A separate integrated coach field can be idle. If built-in speech fails, inspect captions and report it. If the HUD stays unreadable, check the window and standard HUD before retrying. Do not open a second observer.
+Use S only for a requested mic-off session. Use Start CoachMetro Text Only.cmd for captions without speech. Do not enable remote SSH or legacy Pocket routes. In another terminal check `.\Coach.cmd state` twice. Require live=true, the same session, an increasing sample, and a readable clock. Check the launcher for automatic readiness and MIC LIVE True with the correct device. Verify a real question, a relevant reply and actual audio with the player. A separate integrated coach field can be idle. If built-in speech fails, inspect captions and report it. If the HUD stays unreadable, check the window and standard HUD before retrying. Do not open a second observer.
 
 Stop with `.\Coach.cmd stop`, then verify `.\Coach.cmd state` and process exit. Never leave capture running outside private practice.
 

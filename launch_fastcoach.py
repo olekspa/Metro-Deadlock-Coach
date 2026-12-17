@@ -37,7 +37,7 @@ def microphone_flags(choice):
 def main():
     import argparse
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", choices=["openai", "text"], default="openai")
+    parser.add_argument("--output", choices=["auto", "openai", "text", "local"], default="auto")
     parser.add_argument("--collect-maps", action="store_true", help="Save private minimap crops for calibration")
     args = parser.parse_args()
     output = args.output
@@ -47,7 +47,7 @@ def main():
     print("Private Deadlock bot matches only. Open your game first.")
     print("Luna receives game-window frames and questions through your ChatGPT plan.")
     if output != "text":
-        print("Built-in OpenAI voice may read coaching text using your plan. Text-only uses no speech.")
+        print("On low resources, built-in OpenAI voice may read coaching text using your plan. Text-only uses no speech.")
     print("Microphone ON by default. Nearby speech is transcribed locally.")
     flags = microphone_flags(input("Private match: Enter/M = mic ON, S = mic OFF, Q = cancel: "))
     if flags is None:
@@ -61,6 +61,9 @@ def main():
         print("Waiting for the match HUD. Ctrl+C stops coaching.", flush=True)
         state = wait_ready(observer, old.get("session"))
         print("Game window:", state.get("size"), "Starting CoachMetro...", flush=True)
+        from fast_light import detect
+        if output == "auto":
+            output = detect()
         print("Selected output:", output, flush=True)
         if output in ("openai", "text"):
             flags.extend(["--light-output", output])

@@ -1,4 +1,4 @@
-param([switch]$NonInteractive, [switch]$PortableCodex)
+param([switch]$NonInteractive, [switch]$PortableCodex, [switch]$Lite)
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
 if (![Environment]::Is64BitOperatingSystem -or $env:PROCESSOR_ARCHITECTURE -ne 'AMD64') { throw 'Windows x64 required' }
@@ -58,11 +58,20 @@ Write-Host 'Checking monitors, default devices and synthetic HUD scaling'
 if ($LASTEXITCODE) {Write-Warning 'Device inventory unavailable. See docs/AGENT-SETUP.md.'}
 & .venv\Scripts\python.exe -m unittest test_fast_display.Display.test_normalize_coordinates test_fast_display.Display.test_black_bars_and_wrong_layout test_fast_display.Display.test_monitor_recommendations
 if ($LASTEXITCODE) {throw 'HUD scaling self-test failed'}
-Write-Host '[3/5] Fetching public hero templates'
+Write-Host 'Fetching public hero templates'
 & .venv\Scripts\python.exe setup_portraits.py
 if ($LASTEXITCODE) {throw 'Portrait verification failed'}
-Write-Host '[4/5] Testing local Whisper and speech imports'
-& .venv-fast\Scripts\python.exe setup_check.py
+if ($Lite) {
+    Write-Host '[3/5] Lite setup skips local TTS engines and weights'
+    Write-Host '[4/5] Checking local Whisper and subscription speech imports'
+    & .venv-fast\Scripts\python.exe setup_check.py --lite
+} else {
+    Write-Host '[3/5] Verifying and downloading speech engines and model weights'
+    & .venv\Scripts\python.exe setup_assets.py
+    if ($LASTEXITCODE) {throw 'Speech asset setup failed'}
+    Write-Host '[4/5] Checking speech recognition, approved voices and playback cache'
+    & .venv-fast\Scripts\python.exe setup_check.py
+}
 if ($LASTEXITCODE) {throw 'Voice validation failed'}
 Write-Host '[5/5] Checking the game catalog and ChatGPT login'
 & .\Coach.cmd sync
